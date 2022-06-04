@@ -51,4 +51,4 @@ of a project (a file, for instance) through various stages, with respect to cont
 
 # Usage
 
- Check here, on how to [[work with Remote repos from your local machine|Working with Remote repos from your local machine]].
+ Check here, on how to [[work with Remote repos from your local machine| Working with Remote repos]].
