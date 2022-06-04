@@ -42,9 +42,13 @@ contents efficiently.
 
  Git is easy (quoting Linus Torvalds wrt "Linux is easy" statement), it just takes an intelligent developer to understand it.
 
-# Advantages and features of using a Version Control System
+# Advantages and features
  * It helps us with tracking changes (add, modify, delete) in a repository/ project that has been added in it. It also manages the history of these files, along with the author name and date of contributions for the same.
  * It helps us with the traceability of files. This means that it provides a revision of changes made over a while. It helps in identifying the development 
 of a project (a file, for instance) through various stages, with respect to contributions done by several developers.
  * Branching and merging is one of the features that is evidently used more that the creation of repository (obviously). More on it later.
  * It also helps in reduction of errors and duplication of code and files, along with keeping older versions of files as well, in order to track changes done prior to the current/final version of the file/files.
+
+# Usage
+
+ Check here, on how to [[work with Remote repos from your local machine|Working with Remote repos from your local machine]].
