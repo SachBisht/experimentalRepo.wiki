@@ -46,6 +46,6 @@ Follow the steps below to know how to access remote repository through SSH proto
 
   ![git-clone-bash](https://user-images.githubusercontent.com/38837385/171998300-91aa5f92-b10e-4567-b5f1-81f17a5c1e37.png)
 
- **Congratulations, you have successfully cloned a remote repository to your local machine, using the SSH authentication method.**
+ **Congratulations, you have successfully cloned a remote repository to your local machine, using the SSH authentication method. Check [[troubleshooting page| https://github.com/SachBisht/experimentalRepo/wiki/Working-with-Remote-repos#troubleshooting]] if something went wrong. You might find something on this, there.**
 
  **PS: Remember that while using this method, you will have to provide the passphrase at every new instance of the bash. Also, if you don't need to register your key, you can use its name as `id_rsa` or rename your file later, with the same name.**
