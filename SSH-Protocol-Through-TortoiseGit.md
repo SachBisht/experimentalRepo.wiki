@@ -42,4 +42,4 @@ It will show a screen something like this, once its done:
 
 ![tortoisegit-settings-sshClient](https://user-images.githubusercontent.com/38837385/172013878-ee0f4e35-8191-4d6f-ab37-eeecfb0c3feb.png)
 
-**The Remote repository accessing through SSH Protocol, using TortoiseGit was a success. Hope you've been able to do the same. If not, check if there is any kind of troubleshooting at the [[troubleshoot page| https://github.com/SachBisht/experimentalRepo/wiki/Working-with-Remote-repos-from-your-local-machine#troubleshooting]].**
+**The Remote repository accessing through SSH Protocol, using TortoiseGit was a success. Hope you've been able to do the same. If not, check if there is any kind of troubleshooting at the [[troubleshoot page| https://github.com/SachBisht/experimentalRepo/wiki/Working-with-Remote-repos#troubleshooting]].**
