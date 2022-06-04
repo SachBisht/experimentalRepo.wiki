@@ -1,4 +1,4 @@
-# **Troubleshooting SSH Protocol method through Bash**
+There might be a few ways to troubleshoot SSH Protocol method through Bash:
 
 - Check if your agent has the key, and the local program is able to access the remote program using the key.
    
