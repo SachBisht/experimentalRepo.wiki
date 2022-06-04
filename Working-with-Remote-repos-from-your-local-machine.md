@@ -25,7 +25,7 @@
 
 # **Troubleshooting**
 
-**Issues with SSH Accessibility**
+**Issues with SSH Accessibility - Git Bash**
 
 - Check if your agent has the key, and the local program is able to access the remote program using the key.
    
