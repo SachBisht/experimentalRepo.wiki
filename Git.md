@@ -40,7 +40,12 @@ contents efficiently.
 # Working
  (Skip this part if you're not interested in how git works, and rather start working on it directly.)
 
- Git is easy (quoting Linus Torvalds wrt "Linux is easy" statement), it just takes an intelligent developer to understand it.
+ Just like while playing a game, we get through checkpoints. What they do is save our progress till that point. 
+Why are they there? Its more of a failsafe, for when you do something wrong, and instead of starting from the very beginning, you go to your last checkpoint. Git is somewhat similar in working.
+
+Throughout development, a project/ repository has several save points, aka commits. All commits in the project combined, are called as commit history. It allows us to rollback or fast-forward the current code to any other commit in the commit history of the project.
+
+Go ahead and deep dive into [how git works](https://phoenixnap.com/kb/how-git-works).
 
 # Advantages and features
  * It helps us with tracking changes (add, modify, delete) in a repository/ project that has been added in it. It also manages the history of these files, along with the author name and date of contributions for the same.
