@@ -9,5 +9,5 @@ Stay tuned for more content.
 
 # Topics
  * Git
-    - [[Introduction|Git]]
-    - [[Usage| Working with Remote repos from your local machine]]
+    - [[Introduction| Git]]
+    - [[Cloning| Working with Remote repos from your local machine]]
