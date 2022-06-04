@@ -10,4 +10,4 @@ Stay tuned for more content.
 # Topics
  * Git
     - [[Introduction| Git]]
-    - [[Cloning| Working with Remote repos from your local machine]]
+    - [[Cloning| Working with Remote repos]]
