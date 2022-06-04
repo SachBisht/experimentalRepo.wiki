@@ -1,11 +1,11 @@
 # Prerequisite
 
-    * PC/Laptop
-    * Windows on the device above. 
-    * Git installed on the OS above. 
-    * Enthusiasm installed on your mind.
-    * A Saturday Evening.
-    * Coffee (not optional).
+* PC/Laptop
+* Windows on the device above. 
+* Git installed on the OS above. 
+* Enthusiasm installed on your mind.
+* A Saturday Evening.
+* Coffee (not optional).
 
 
 # Introduction
