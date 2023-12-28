@@ -11,3 +11,5 @@
 - **Creating a new repository** : This is the first operation that is performed while working with a new repository.
 
 - **Pull** : Pull is use to get the data from your remote repository to your local repository.
+
+- **Cloning a repository** : This is the first operation that is performed while working with a new repository.
