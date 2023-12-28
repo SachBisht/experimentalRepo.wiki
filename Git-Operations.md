@@ -10,6 +10,6 @@
 
 - **Creating a new repository** : This is the first operation that is performed while working with a new repository.
 
-- **Pull** : Pull is use to get the data from your remote repository to your local repository.
+- **Pull** : Pull is use to get the data from your remote repository to your local repository. It gets the metadata as well as the file/content updates.
 
-- **Cloning a repository** : This is the first operation that is performed while working with a new repository.
+- **Fetch** : Fetch is use to perform a metadata fetch only. It does not get the file/content changes from remote repository to your local repository.
