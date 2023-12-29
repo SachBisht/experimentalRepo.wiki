@@ -13,3 +13,15 @@
 - **Pull** : Pull is use to get the data from your remote repository to your local repository. It gets the metadata as well as the file/content updates.
 
 - **Fetch** : Fetch is use to perform a metadata fetch only. It does not get the file/content changes from remote repository to your local repository.
+-----------------------------------------
+- **Commit** : Commit is done when changes and addition/removals of files/content is to be staged locally, and are ready to be pushed to remote Repository.
+
+- **Push** : Fetch is use to perform a metadata fetch only. It does not get the file/content changes from remote repository to your local repository.
+
+- **Stash** : Fetch is use to perform a metadata fetch only. It does not get the file/content changes from remote repository to your local repository.
+
+- **Stash Pop** : Fetch is use to perform a metadata fetch only. It does not get the file/content changes from remote repository to your local repository.
+
+- **Merge** : Fetch is use to perform a metadata fetch only. It does not get the file/content changes from remote repository to your local repository.
+
+- **Switch/Checkout** : Fetch is use to perform a metadata fetch only. It does not get the file/content changes from remote repository to your local repository.
